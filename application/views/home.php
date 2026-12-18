@@ -1790,7 +1790,7 @@
 					<i class="icon-time"></i>
 					Hari Senin - Kamis Pukul 07:30 - 16:00
 					<br>
-					Hari Jum'at Pukul 07:30 - 16:30
+					Hari Jum'at Pukul 07:30 - 14:30
 					<br>
 				</p>
 				<p class="mt-0 mb-0"><i class="fab fa-whatsapp"></i> WhatsApp : <b>0853 7163 8593</b>
