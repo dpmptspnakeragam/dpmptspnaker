@@ -1788,9 +1788,9 @@
 					</i> Jam Operasional :
 					<br>
 					<i class="icon-time"></i>
-					Hari Senin - Kamis Pukul 07:30 - 16:00
+					Senin - Kamis Pukul <b>07:30 - 16:00</b>
 					<br>
-					Hari Jum'at Pukul 07:30 - 14:30
+					Jum'at Pukul <b>07:30 - 14:00</b>
 					<br>
 				</p>
 				<p class="mt-0 mb-0"><i class="fab fa-whatsapp"></i> WhatsApp : <b>0853 7163 8593</b>
